@@ -60,7 +60,14 @@
 
 `개인 프로젝트` `2026.03 ~ 현재` `TypeScript · React · Vite · Cloudflare Workers`
 
-<img src="assets/saju.jpg" alt="사주 서비스" width="100%">
+<table>
+  <tr>
+    <td width="55%"><img src="assets/saju.jpg" alt="사주 서비스 첫 화면"></td>
+    <td width="45%"><img src="assets/saju-result.jpg" alt="사주 결과 화면"></td>
+  </tr>
+</table>
+
+오른쪽은 예시 생년월일로 뽑은 결과 화면이고, 풀이 본문은 흐리게 처리했습니다.
 
 생년월일과 태어난 시각·장소를 입력하면 명식을 계산하고 글로 풀어 주는 서비스입니다. [gallida.com](https://gallida.com)에서 운영하고 있습니다.
 
