@@ -6,6 +6,7 @@
 만든 기능은 **테스트와 숫자로 확인**하고, 문제가 나오면 원인을 찾아 다시 생기지 않게 고칩니다.
 컴퓨터공학을 전공했고, **게임 개발, 게임 기획, PM** 직무에 지원합니다.
 
+[![이메일](https://img.shields.io/badge/이메일-leeyong0159@gmail.com-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:leeyong0159@gmail.com)
 [![알까기 대난투 영상](https://img.shields.io/badge/알까기_대난투-소개_영상-c2563e?style=flat-square)](assets/alkkagi-trailer.mp4)
 [![gallida.com](https://img.shields.io/badge/사주-gallida.com-5b8f7b?style=flat-square)](https://gallida.com)
 [![market-lens](https://img.shields.io/badge/market--lens-저장소-e2b35a?style=flat-square)](https://github.com/amugeona0159/stock-btc)
@@ -186,7 +187,7 @@
 - 떨어져 사는 가족도 환자 상태를 확인할 수 있는 환자 케어 보조 서비스 "굿케어"를 팀으로 기획하고 만들어 본선에 올랐습니다. 입상은 하지 못했습니다.
 - 프론트엔드, 백엔드, 디자인, PM 가운데 PM 직무로 지원해 참가했습니다. 회의마다 시간, 목적, 준비할 내용을 같은 양식으로 공지하고 진행했습니다.
 - 사용자 유형 네 가지(환자, 간병인, 가족, 병원)마다 가입할 때 받아야 할 정보와 동의 항목을 정리하고, 환자 코드로 사용자를 연결하는 방식을 제안했습니다.
-- 본선 당일 발표 자료와 문서를 정리해 팀에 공유했습니다.
+- 본선 발표 자료의 내용과 장표 구성을 기획해 디자이너에게 넘겼고, 제출 문서를 작성했습니다.
 
 [자세히 보기](activities/goodcare.md) · [서비스 보기](https://good-care.vercel.app)
 
