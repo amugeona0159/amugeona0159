@@ -29,28 +29,47 @@
 
 ## 기술
 
-**주력**&nbsp;
+**주력 언어**&nbsp;
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+
+**경험한 언어**&nbsp;
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Java](https://img.shields.io/badge/Java-E76F00?style=flat-square)
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
+![Godot Shader](https://img.shields.io/badge/Godot_Shader-478CBF?style=flat-square)
+
+**주력 도구**&nbsp;
+![Godot 4](https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godotengine&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 
-**경험**&nbsp;
-![Godot](https://img.shields.io/badge/Godot_4-478CBF?style=flat-square&logo=godotengine&logoColor=white)
-![Phaser](https://img.shields.io/badge/Phaser_3-8A2BE2?style=flat-square)
+**경험한 도구**&nbsp;
+![Phaser 3](https://img.shields.io/badge/Phaser_3-8A2BE2?style=flat-square)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![LightGBM](https://img.shields.io/badge/LightGBM-2E7D32?style=flat-square)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square)
 ![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
 | 기술 | 사용한 곳 |
 |---|---|
-| Godot 4, Phaser 3 | 알까기 대난투, Voyager Atelier, market-lens 공장 화면 |
-| TypeScript, React | Voyager Atelier, 사주, market-lens 화면 |
-| Python, FastAPI, pandas, LightGBM | market-lens |
+| GDScript, Godot 4, Godot Shader | 알까기 대난투 (스크립트 482개, 셰이더 47개) |
+| TypeScript, React, Phaser 3 | Voyager Atelier, 사주, market-lens 화면과 공장 화면 |
+| Node.js, Express, Prisma, SQL | Voyager Atelier 서버 (계정, 세이브 동기화) |
+| Python, FastAPI, pandas, LightGBM | market-lens 분석 서버와 예측 모델. 알까기 대난투의 이펙트 제작 스크립트(Blender) |
+| JavaScript, HTML, CSS, Tailwind CSS | 책임 (KT 에이블스쿨 4차 미니프로젝트), Voyager Atelier, 사주 |
+| Java, Spring Boot | 책임 서버 |
+| Playwright | Voyager Atelier E2E 테스트, market-lens 화면 검사 |
 | Cloudflare Workers, GitHub Actions | 사주 배포, market-lens 매일 재학습 |
-| Java, Spring Boot | 책임 (KT 에이블스쿨 4차 미니프로젝트) |
 | Jira, GitLab | 엘리스그룹 일경험 (이슈 배정, 코드 리뷰) |
 | MS Teams | 엘리스그룹 일경험, KT 에이블스쿨 (팀 보고, 조별 과제 협업) |
 | GitHub | 전체 프로젝트 (이슈, PR, Actions) |
