@@ -8,9 +8,9 @@
 
 <table>
   <tr>
-    <td align="center" width="33%"><h3>27,664판</h3>market-lens의 예측 구간을<br>과거 데이터로 채점한 횟수</td>
-    <td align="center" width="33%"><h3>24개 중 23개</h3>사주의 절기 계산이 공개 만세력과<br>1분 안으로 맞은 개수</td>
-    <td align="center" width="33%"><h3>37종 · 7개 언어</h3>알까기 대난투의<br>증강 수와 지원 언어</td>
+    <td align="center" width="300"><h3>27,664판</h3>market-lens의 예측 구간을<br>과거 데이터로 채점한 횟수</td>
+    <td align="center" width="300"><h3>24개 중 23개</h3>사주의 절기 계산이 공개 만세력과<br>1분 안으로 맞은 개수</td>
+    <td align="center" width="300"><h3>37종 · 7개 언어</h3>알까기 대난투의<br>증강 수와 지원 언어</td>
   </tr>
 </table>
 
