@@ -46,7 +46,8 @@
 | Python, FastAPI, pandas, LightGBM | market-lens |
 | Cloudflare Workers, GitHub Actions | 사주 배포, market-lens 매일 재학습 |
 | Java, Spring Boot | 책임 (KT 에이블스쿨 4차 미니프로젝트) |
-| Jira, GitLab, MS Teams | 엘리스그룹 일경험 (이슈 배정, 코드 리뷰, 팀 보고) |
+| Jira, GitLab | 엘리스그룹 일경험 (이슈 배정, 코드 리뷰) |
+| MS Teams | 엘리스그룹 일경험, KT 에이블스쿨 (팀 보고, 조별 과제 협업) |
 | GitHub | 전체 프로젝트 (이슈, PR, Actions) |
 
 ## 프로젝트
