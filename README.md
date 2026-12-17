@@ -2,9 +2,14 @@
 
 ### 안녕하세요, 김건우입니다.
 
-게임과 웹 서비스를 만듭니다. 알까기 게임은 2027년 스팀 출시를 준비하고 있고, 사주 사이트 [gallida.com](https://gallida.com)을 운영하고 있습니다.
-만든 기능은 테스트와 숫자로 확인하고, 문제가 나오면 원인을 찾아 다시 생기지 않게 고칩니다.
-컴퓨터공학을 전공했고, 게임 개발, 게임 기획, PM 직무에 지원합니다.
+게임과 웹 서비스를 만듭니다. 알까기 게임은 **2027년 스팀 출시**를 준비하고 있고, 사주 사이트 [gallida.com](https://gallida.com)을 운영하고 있습니다.
+만든 기능은 **테스트와 숫자로 확인**하고, 문제가 나오면 원인을 찾아 다시 생기지 않게 고칩니다.
+컴퓨터공학을 전공했고, **게임 개발, 게임 기획, PM** 직무에 지원합니다.
+
+[![알까기 대난투 영상](https://img.shields.io/badge/알까기_대난투-소개_영상-c2563e?style=flat-square)](assets/alkkagi-trailer.mp4)
+[![gallida.com](https://img.shields.io/badge/사주-gallida.com-5b8f7b?style=flat-square)](https://gallida.com)
+[![market-lens](https://img.shields.io/badge/market--lens-저장소-e2b35a?style=flat-square)](https://github.com/amugeona0159/stock-btc)
+[![Voyager Atelier](https://img.shields.io/badge/Voyager_Atelier-저장소-1d2433?style=flat-square)](https://github.com/peeta0126/monster-rpg)
 
 <table>
   <tr>
@@ -190,7 +195,7 @@
 
 | 프로젝트 | 내용 | 맡은 일 |
 |---|---|---|
-| [책임](https://github.com/KT-AIVLE-miniProject-4th/walking_library) · 4차 미니프로젝트 (6인) | 글을 책으로 등록하고 AI로 표지를 만드는 창작 플랫폼. React 화면과 [Spring Boot 서버](https://github.com/KT-AIVLE-miniProject-4th/walking_library_backend) | 도서 목록 정렬(등록순·인기순·가나다순), 로그인 상태에 따른 버튼 표시, 헤더·푸터. 서버에서는 좋아요 API의 예외 처리와 트랜잭션, 도서 입력값 검증, Postman 요청 모음. 팀 문서와 README 작성. 기여도 약 20% (이슈 40개 중 7개, 커밋 126개 중 32개) |
+| [책임](https://github.com/KT-AIVLE-miniProject-4th/walking_library) · 4차 미니프로젝트 (6인) | 글을 책으로 등록하고 AI로 표지를 만드는 창작 플랫폼. React 화면과 [Spring Boot 서버](https://github.com/KT-AIVLE-miniProject-4th/walking_library_backend) | 화면: 도서 목록 정렬, 로그인 상태에 따른 버튼 표시, 헤더·푸터. 서버: 좋아요 API 예외 처리와 트랜잭션, 입력값 검증. 팀 문서와 README 작성. 기여도 약 20% (이슈 40개 중 7개, 커밋 126개 중 32개) |
 | AI 강사 Agent · 3차 미니프로젝트 | PDF 교안을 넣으면 강의 영상을 만들어 주는 에이전트 | 대본에서 설명 중인 부분을 확대해 보여 주는 영상 변환, 영상 생성 시간을 줄이는 캐싱 |
 
 ### 건국대학교 ESG지원단 · SW엔지니어 트랙 수료
