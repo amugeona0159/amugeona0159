@@ -11,7 +11,7 @@
 | 기간 | 2026.03 ~ 현재 |
 | 기술 | TypeScript · React · Vite · Cloudflare Workers |
 | 맡은 일 | 명식 계산, 풀이, 화면, 배포 전부 |
-| 주소 | [gallida.com](https://gallida.com) (유료 풀이 코드가 들어 있어 저장소는 비공개) |
+| 주소 | [gallida.com](https://gallida.com) |
 
 생년월일과 태어난 시각·장소를 입력하면 명식을 계산하고 글로 풀어 주는 서비스입니다.
 
