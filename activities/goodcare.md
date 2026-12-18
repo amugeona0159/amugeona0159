@@ -1,4 +1,4 @@
-[← 프로필로 돌아가기](../PORTFOLIO.md#ai-hellothon-2024-본선-진출-pm)
+[← 포트폴리오로 돌아가기](../PORTFOLIO.md#ai-hellothon-2024-본선-진출-pm)
 
 # 굿케어 (GOODCARE)
 
