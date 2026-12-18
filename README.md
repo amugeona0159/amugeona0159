@@ -32,6 +32,15 @@
 - **밸런스는 도구로 돌려 보고, 오류는 원인을 찾아 고칩니다.** 알까기 대난투는 자동 대전 도구로, Voyager Atelier는 밸런스 시뮬레이터로 수치를 돌려 본 뒤에 고쳤습니다. Voyager Atelier에서 세이브가 다른 계정과 섞였을 때는 세이브에 주인을 기록하는 구조로 바꿔 막았습니다.
 - **요구사항과 일정을 문서로 관리합니다.** Voyager Atelier는 요구사항 111개를 우선순위, 상태, 담당자와 함께 관리해 전부 끝냈습니다. 해커톤에는 PM 직무로 참가해 회의 일정과 안건을 맡았고, 엘리스그룹에서는 Jira와 코드 리뷰를 거치는 방식으로 일했습니다.
 
+**희망 직무와 근거**
+
+| 직무 | 근거가 되는 경험 |
+|---|---|
+| 게임 개발 | 알까기 대난투(Godot 4, GDScript), Voyager Atelier(Phaser 3, TypeScript) |
+| 게임 기획 | 알까기 대난투의 증강 37종과 시너지 35종 설계, Voyager Atelier의 전투 공식과 밸런스 |
+| PM | Voyager Atelier 요구사항 111개 관리, AI Hellothon 팀 PM |
+| SI 개발 | 엘리스그룹에서 운영 중인 서비스의 이슈를 Jira로 받아 수정, Java·Spring Boot 서버(책임), 토스증권 Open API 연동(market-lens), 요구사항 명세서 기준 개발(Voyager Atelier) |
+
 ## 기술
 
 **주력 언어**&nbsp;
