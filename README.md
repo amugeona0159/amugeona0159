@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Kim Gunwoo" width="100%">
+<img src="assets/banner-v2.png" alt="Kim Gunwoo" width="100%">
 
 ### 안녕하세요, 김건우입니다.
 
