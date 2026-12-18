@@ -8,7 +8,7 @@
 
 만든 것은 **테스트와 숫자로 확인**합니다. 문제가 생기면 원인을 찾아서, 같은 문제가 다시 나오지 않게 고칩니다.
 
-컴퓨터공학을 전공했고, **게임 개발, 게임 기획, PM** 직무에서 일하고 싶습니다.
+컴퓨터공학을 전공했고, **게임 개발, 게임 기획, PM, SI 개발** 직무에서 일하고 싶습니다.
 
 [![이메일](https://img.shields.io/badge/이메일-leeyong0159@gmail.com-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:leeyong0159@gmail.com)
 [![알까기 대난투 영상](https://img.shields.io/badge/알까기_대난투-소개_영상-c2563e?style=flat-square)](assets/alkkagi-trailer.mp4)
