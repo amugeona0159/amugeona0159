@@ -2,10 +2,10 @@
 
 ### 안녕하세요, 김건우입니다.
 
-[![포트폴리오](https://img.shields.io/badge/포트폴리오-전체_보기-c2563e?style=flat-square)](PORTFOLIO.md)
+[![포트폴리오](https://img.shields.io/badge/포트폴리오-전체_보기-c2563e?style=flat-square)](https://github.com/amugeona0159/portfolio)
 [![이메일](https://img.shields.io/badge/이메일-leeyong0159@gmail.com-555555?style=flat-square&logo=gmail&logoColor=white)](mailto:leeyong0159@gmail.com)
 [![gallida.com](https://img.shields.io/badge/사주-gallida.com-5b8f7b?style=flat-square)](https://gallida.com)
-[![알까기 대난투 영상](https://img.shields.io/badge/알까기_대난투-소개_영상-e2b35a?style=flat-square)](assets/alkkagi-trailer.mp4)
+[![알까기 대난투 영상](https://img.shields.io/badge/알까기_대난투-소개_영상-e2b35a?style=flat-square)](https://github.com/amugeona0159/portfolio/blob/main/assets/alkkagi-trailer.mp4)
 
 - 제가 만든 프로그램으로 더 많은 사람이 행복했으면 좋겠습니다.
 - 떠올린 것을 기획으로 정리하고, 사람들이 실제로 쓸 수 있을 때까지 만듭니다.
@@ -41,9 +41,9 @@
 
 | 프로젝트 | 설명 | 기간 |
 |---|---|---|
-| [알까기 대난투](projects/alkkagi.md) | 증강을 골라 싸우는 2인 대전 게임. 2027년 스팀 출시 예정 | 2026.10 ~ 현재 |
-| [Voyager Atelier](projects/voyager-atelier.md) | 브라우저 몬스터 수집 RPG. 졸업작품 | 2026.03 ~ 2026.09 |
-| [market-lens](projects/market-lens.md) | 차트 분석·예측 도구와 계좌를 보여 주는 공장 화면 | 2026.08 ~ 현재 |
-| [사주](projects/saju.md) | 명식 계산·풀이 서비스. gallida.com 운영 | 2026.03 ~ 현재 |
+| [알까기 대난투](https://github.com/amugeona0159/portfolio/blob/main/projects/alkkagi.md) | 증강을 골라 싸우는 2인 대전 게임. 2027년 스팀 출시 예정 | 2026.10 ~ 현재 |
+| [Voyager Atelier](https://github.com/amugeona0159/portfolio/blob/main/projects/voyager-atelier.md) | 브라우저 몬스터 수집 RPG. 졸업작품 | 2026.03 ~ 2026.09 |
+| [market-lens](https://github.com/amugeona0159/portfolio/blob/main/projects/market-lens.md) | 차트 분석·예측 도구와 계좌를 보여 주는 공장 화면 | 2026.08 ~ 현재 |
+| [사주](https://github.com/amugeona0159/portfolio/blob/main/projects/saju.md) | 명식 계산·풀이 서비스. gallida.com 운영 | 2026.03 ~ 현재 |
 
-강점, 프로젝트별로 제가 한 일, 경험, 교육은 [포트폴리오](PORTFOLIO.md)에 정리했습니다.
+강점, 프로젝트별로 제가 한 일, 경험, 교육은 [포트폴리오](https://github.com/amugeona0159/portfolio)에 정리했습니다.
