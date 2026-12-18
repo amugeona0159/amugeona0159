@@ -1,4 +1,4 @@
-[← 프로필로 돌아가기](../README.md#3-market-lens)
+[← 프로필로 돌아가기](../PORTFOLIO.md#3-market-lens)
 
 # market-lens
 

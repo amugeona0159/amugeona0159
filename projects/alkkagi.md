@@ -1,4 +1,4 @@
-[← 프로필로 돌아가기](../README.md#1-알까기-대난투-alkkagi-brawl)
+[← 프로필로 돌아가기](../PORTFOLIO.md#1-알까기-대난투-alkkagi-brawl)
 
 # 알까기 대난투 (Alkkagi Brawl)
 

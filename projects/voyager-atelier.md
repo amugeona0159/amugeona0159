@@ -1,4 +1,4 @@
-[← 프로필로 돌아가기](../README.md#2-voyager-atelier)
+[← 프로필로 돌아가기](../PORTFOLIO.md#2-voyager-atelier)
 
 # Voyager Atelier
 
